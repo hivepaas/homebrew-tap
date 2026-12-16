@@ -1,9 +1,9 @@
 cask "shellwing" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "30dac7f115a7af4ea8c741bd58d70b897f1c12fc72fb23e0300fdb99f964648e",
-         intel: "395d634c5305918dfef05b1b1343576fc414ba0b1844567c1319563a89fb47cb"
+  version "1.0.2"
+  sha256 arm:   "bdf6f7b4d3a75192ce51e081363efd2a91f90e2d35dca6101c5d3b4e9ff14111",
+         intel: "07eb58e8e69e6ed90d2fd4ef3ca48915ab877406f68f675b6963028aa7617a81"
 
   url "https://github.com/hivepaas/shellwing/releases/download/v#{version}/shellwing_#{version}_macos_#{arch}.app.tar.gz"
   name "shellwing"
